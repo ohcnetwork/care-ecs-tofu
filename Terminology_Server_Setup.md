@@ -90,7 +90,3 @@ curl -X POST --header 'Content-Type: multipart/form-data' --header 'Accept: appl
 ```
 
 
-# Instructions to load up FHIR HL7 Data
-
-sudo apt-get install npm
-
